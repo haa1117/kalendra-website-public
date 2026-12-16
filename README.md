@@ -4,7 +4,9 @@
 
 **The public landing and early-access site for Kalendra, an AI scheduling assistant: a single-page React site with hand-built SVG, CSS and JavaScript animation, a waitlist form, and in-page legal notices.**
 
-### [Live website: getkalendra.com](https://getkalendra.com/)
+### [Website: getkalendra.com](https://getkalendra.com/)
+
+This case study describes the early-access version of the site. getkalendra.com has since been redesigned.
 
 **Desktop · Mobile web**<br/>
 React 18 · Vite 5 · GSAP ScrollTrigger · EmailJS · Plain CSS · Netlify
@@ -38,7 +40,6 @@ React 18 · Vite 5 · GSAP ScrollTrigger · EmailJS · Plain CSS · Netlify
 | **Animation** | SVG, CSS keyframes, `requestAnimationFrame` and GSAP, with no video or Lottie files |
 | **Build output** | About 334 kB of JavaScript (114 kB gzipped) and 33 kB of CSS in a clean production build |
 | **Source size** | 26 components and 26 stylesheets, roughly 3,500 lines |
-| **Product status** | The app is pre-release; the site says so and the store badges are hidden |
 
 ## Screenshots
 

@@ -24,7 +24,7 @@ Live site: [getkalendra.com](https://getkalendra.com/)
 
 - **Get Early Access Now** in the header scrolls to the form.
 - **Join Community** in the hero links out to a community group.
-- **Store badges** for the App Store and Google Play exist in the source, but are hidden by CSS and have placeholder links, which matches the pre-release status.
+- **Store badges** for the App Store and Google Play exist in the source, but are hidden by CSS and have placeholder links.
 
 ## The early-access form
 
