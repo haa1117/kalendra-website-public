@@ -16,6 +16,7 @@ React 18 · Vite 5 · GSAP ScrollTrigger · EmailJS · Plain CSS · Netlify
 ![GSAP](https://img.shields.io/badge/GSAP-ScrollTrigger-88CE02?logo=greensock&logoColor=black)
 ![CSS](https://img.shields.io/badge/CSS-hand--written-1572B6?logo=css3&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Hosted%20on-Netlify-00C7B7?logo=netlify&logoColor=white)
+![For sale](https://img.shields.io/badge/Product-For%20sale-7C4DFF)
 
 <table>
   <tr>
@@ -27,6 +28,14 @@ React 18 · Vite 5 · GSAP ScrollTrigger · EmailJS · Plain CSS · Netlify
 </div>
 
 ---
+
+<!-- fw-sale:start -->
+## Reach & Availability
+
+| | |
+|---|---|
+| **Product sale** | This is a Future Watch product and it is **available to buy or license** for your own business. [Ask about buying Kalendra Website](https://futurewatch.co/contact?type=product&ref=kalendra-website) or email [hassanalialvi1117@gmail.com](mailto:hassanalialvi1117@gmail.com). |
+<!-- fw-sale:end -->
 
 ## Product at a Glance
 
@@ -45,7 +54,7 @@ React 18 · Vite 5 · GSAP ScrollTrigger · EmailJS · Plain CSS · Netlify
 
 <table>
   <tr>
-    <td align="center"><img src="assets/screenshots/kalendra-website-conversation.webp" width="420" alt="Talk to Kalendra section with an animated chat conversation over a sunset image" /><br/><sub><b>Conversation demo</b><br/>Bubbles expand from a waveform and type in sequence</sub></td>
+    <td align="center"><img src="assets/screenshots/kalendra-website-conversation.webp" width="420" alt="Talk to Kalendra section with an animated chat conversation over a sunset image" /><br/><sub><b>Animated conversation</b><br/>Bubbles expand from a waveform and type in sequence</sub></td>
     <td align="center"><img src="assets/screenshots/kalendra-website-capabilities.webp" width="420" alt="Capabilities section with an animated logo branching to Google, Outlook and Zoom icons and three feature cards" /><br/><sub><b>Capabilities</b><br/>Logo expands and draws lines to integrations</sub></td>
   </tr>
   <tr>
@@ -70,7 +79,7 @@ React 18 · Vite 5 · GSAP ScrollTrigger · EmailJS · Plain CSS · Netlify
 
 ## Key Features
 
-- **Conversational demo.** An animated chat in which a user asks Kalendra to clear a Friday afternoon and gets a reply. Each bubble starts as a small animated waveform, expands into a bubble and types its text, on a staggered timeline that loops every 35 seconds.
+- **Conversation animation.** An animated chat in which a user asks Kalendra to clear a Friday afternoon and gets a reply. Each bubble starts as a small animated waveform, expands into a bubble and types its text, on a staggered timeline that loops every 35 seconds.
 - **Capabilities diagram.** The Kalendra logo grows from a square into a pill, draws three curved lines and drops in Google, Outlook and Zoom icons. The curves are computed from a handful of numeric parameters.
 - **Glass lens ticker.** A magnifier-style lens travels over a list of job titles. The distortion comes from an SVG `feTurbulence` and `feDisplacementMap` filter, driven by a `requestAnimationFrame` loop.
 - **Hero motion.** A looping wave logo built from animated SVG paths, beside rows of suggestion chips that scroll continuously.
